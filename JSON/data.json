@@ -1,0 +1,24 @@
+{
+	"name": "YUGA",
+	"score": 11.75,
+	"isAdmin": false,
+	"license": null,
+	"shopItems": [
+		"food",
+		"cloths",
+		"sunflower oil"
+	],
+	"myObj": {
+		"name": "nested",
+		"marks": 45,
+		"shopItem2": [
+			"food",
+			"cloths",
+			{
+				"a": true
+			}
+		]
+	}
+}
+
+
